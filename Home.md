@@ -1,0 +1,2 @@
+Welcome to the cpbw1 wiki!
+cd tmp>git clone 倉儲>cd 倉儲>git config user.email>git config user.name>git branch gh-pages>git checkout gh-pages>複製的檔案到TMP>git add-A>git commit -m “initial add”>git push origin gh-pages
