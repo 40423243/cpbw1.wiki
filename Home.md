@@ -1,2 +1,2 @@
 Welcome to the cpbw1 wiki!
-cd tmp>git clone 倉儲>cd 倉儲>git config user.40423243@gm.nfu.edu.tw>git config user.40423243>git branch gh-pages>git checkout gh-pages>複製的檔案到TMP>git add-A>git commit -m “initial add”>git push origin gh-pages
+cd tmp>git clone 倉儲>cd 倉儲>git checkout gh-pages>git config user.40423243@gm.nfu.edu.tw>git config user.40423243>複製的檔案到TMP>git add-A>git commit -m “initial add”>git push origin gh-pages
