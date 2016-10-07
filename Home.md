@@ -3,3 +3,5 @@ cd tmp>git clone 倉儲>cd 倉儲>git checkout gh-pages>git config user.email 40
 
 git config --global http.proxy http://proxy.mde.tw:3128
 git config --global https.proxy http://proxy.mde.tw:3128
+git config --global user.name "40423243"
+git config --global user.email 40423243@gm.nfu.edu.tw
